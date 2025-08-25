@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Pc\\source\\repos\\jwt\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|c:\\users\\pc\\source\\repos\\jwt\\jwt\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|solutionrelative:jwt\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|c:\\users\\pc\\source\\repos\\jwt\\jwt\\models\\loginuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|solutionrelative:jwt\\models\\loginuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|c:\\users\\pc\\source\\repos\\jwt\\jwt\\constants\\userconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|solutionrelative:jwt\\constants\\userconstants.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|c:\\users\\pc\\source\\repos\\jwt\\jwt\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|solutionrelative:jwt\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|c:\\users\\pc\\source\\repos\\jwt\\jwt\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|solutionrelative:jwt\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|c:\\users\\pc\\source\\repos\\jwt\\jwt\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|solutionrelative:jwt\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|c:\\users\\pc\\source\\repos\\jwt\\jwt\\models\\productsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|solutionrelative:jwt\\models\\productsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|c:\\users\\pc\\source\\repos\\jwt\\jwt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|solutionrelative:jwt\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|c:\\users\\pc\\source\\repos\\jwt\\jwt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2F1731F0-72BC-4F63-8072-4C1260EB648E}|jwt\\jwt.csproj|solutionrelative:jwt\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserConstants.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Constants\\UserConstants.cs",
+              "RelativeDocumentMoniker": "jwt\\Constants\\UserConstants.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Constants\\UserConstants.cs",
+              "RelativeToolTip": "jwt\\Constants\\UserConstants.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:44:23.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "jwt\\Models\\UserModel.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Models\\UserModel.cs",
+              "RelativeToolTip": "jwt\\Models\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:44:18.056Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginUser.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Models\\LoginUser.cs",
+              "RelativeDocumentMoniker": "jwt\\Models\\LoginUser.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Models\\LoginUser.cs",
+              "RelativeToolTip": "jwt\\Models\\LoginUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:44:09.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "jwt\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "jwt\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:40:50.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "jwt\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "jwt\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:34:14.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProductsModel.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Models\\ProductsModel.cs",
+              "RelativeDocumentMoniker": "jwt\\Models\\ProductsModel.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Models\\ProductsModel.cs",
+              "RelativeToolTip": "jwt\\Models\\ProductsModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:34:05.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\appsettings.json",
+              "RelativeDocumentMoniker": "jwt\\appsettings.json",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\appsettings.json",
+              "RelativeToolTip": "jwt\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-25T19:15:12.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "jwt\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "jwt\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T19:13:23.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Program.cs",
+              "RelativeDocumentMoniker": "jwt\\Program.cs",
+              "ToolTip": "C:\\Users\\Pc\\source\\repos\\jwt\\jwt\\Program.cs",
+              "RelativeToolTip": "jwt\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T18:48:11.182Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
